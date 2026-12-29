@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up page</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="all-signup">
+    <div class="all-signup">
+      <div class="signup-container">
+
+        <form class="form-box" method="POST" action="process.php">
+          <h2 class="h2">Create New Account</h2>
+
+          <div class="input-group">
+            <input type="text" name="name" placeholder="Full Name" required />
+          </div>
+
+          <div class="input-group">
+            <input type="email" name="email" placeholder="Email Address" required />
+          </div>
+
+          <div class="input-group">
+            <input type="text" name="username" placeholder="User Name" required />
+          </div>
+
+          <div class="input-group">
+            <input type="password" name="password" placeholder="Password" required />
+          </div>
+
+          <div class="input-group">
+            <input type="password" name="confirm" placeholder="Confirm Password" required />
+          </div>
+
+          <button type="submit" class="btn">Create Account</button>
+
+          <p class="footer-text">
+            لديك حساب بالفعل؟
+            <a href="Sign in.html">تسجيل الدخول</a>
+          </p>
+        </form>
+
+      </div>
+
+      <a href="Home.html">
+        <img src="img/logo 3.png" class="signup-img" />
+      </a>
+    </div>
+
+  </body>
+</html>

@@ -1,0 +1,172 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مطعم الشامي - القائمة الاحترافية</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>EL_Shamy Restorant</title>
+  </head>
+  <body>
+    <!-- header -->
+    <div class="header">
+      <nav class="hlogo">
+                <a href="Home.html">
+        <img class="logo" src="img/logo 1.png">
+        </a>
+        <h3 class="name" href="Home.html" target="_self">EL_Shamy</h3>
+      </nav>
+      <div class="linkes">
+        <a class="bages" href="Home.html" target="_self"><b>Home</b></a>
+        <a href="About Us.html" target="_self" class="active"><b>Menu</b></a>
+        <a class="bages" href="About Us.html" target="_self"><b>About Us</b></a>
+        <a class="bages" href="Contacts.html" target="_self"><b>Contact</b></a>
+        <a href="Sign in.html">
+          <button><b>Sign in</b></button>
+        </a>
+        <a href="Sign up.html">
+          <button><b>Sign up</b></button>
+        </a>
+      </div>
+    </div>
+    <!-- body -->
+    <hr />
+    <div>
+      <div class="back">
+        <img src="img/back.jpg" />
+      </div>
+    </div>
+    <!--Omar-->
+    <!-- menu -->
+    <div class="all-menu">
+      <div class="menu-board">
+        <h1 class="logo">El_Shamy</h1>
+        <p class="tagline">أصالة الضيافة السورية</p>
+
+        <div class="slider-viewport">
+          <button class="nav-btn prev" onclick="moveSlide(-1)">&#10094;</button>
+          <button class="nav-btn next" onclick="moveSlide(1)">&#10095;</button>
+
+          <div class="slides" id="slider">
+            <img
+              src="assets/images/shami1.JPG.jpg"
+              class="menu-img"
+              alt="المنيو 1"
+              onclick="openLightbox(0)"
+            />
+            <img
+              src="assets/images/shami2.jpg.jpg"
+              class="menu-img"
+              alt="المنيو 2"
+              onclick="openLightbox(1)"
+            />
+          
+          </div>
+        </div>
+
+        <div class="dots-nav" id="dotsContainer"></div>
+
+        <a href="https://wa.me/201126002800?text=السلام%20عليكم%20لو%20سمحت%20عايز%20اطلب%20اوردر" class="order-btn" target="_blank">
+          <span>اطلب الان عبر الواتساب</span>
+        </a>
+      </div>
+
+      <div id="lightbox" class="lightbox">
+        <span class="close-btn" onclick="closeLightbox()">&times;</span>
+
+        <button class="lb-nav-btn lb-prev" onclick="changeLightboxSlide(-1)">
+          &#10094;
+        </button>
+        <img id="lightboxImg" class="lightbox-content" />
+        <button class="lb-nav-btn lb-next" onclick="changeLightboxSlide(1)">
+          &#10095;
+        </button>
+
+        <div id="caption"></div>
+      </div>
+
+      <script src="script.js"></script>
+    </div>
+    <br />
+    <!-- footer -->
+    <nav class="footer">
+      <!-- GROUB-1 -->
+      <nav class="text-footer">
+        <h2>Our Office Location</h2>
+       <p class="pfooter">
+          Lake Governorate,EELU Student In Sadat City Senter.<br>
+          1800 1234 56789 / 9853.2100987 <br>
+          BY/Team El_molok <br>
+          ENG/Kareem Sharf <br>
+          ENG/Amr Ayman <br>
+          ENG/Amr Mohamed <br>
+          ENG/Omar <br>
+          5/7/2026
+        </p>
+      </nav>
+
+      <!-- GROUB-2 -->
+      <div>
+        <h2>contacts</h2>
+        <p class="pcontacts">
+          +201012716500 - +201126002800<br />
+          +201050332649 - +201120503663<br />
+          +201204888228 - +201050332648<br /><br />
+          شارع سعد بن ابى وقاص, Sadat City, Egypt, 0020
+        </p>
+      </div>
+
+      <!-- GROUB-3 -->
+      <div class="logo-2">
+                <a href="Home.html">
+        <img src="img/logo 3.png">
+        </a>
+      </div>
+      <nav class="social">
+        <h2>Our Social</h2>
+        <div class="social-icons">
+          <!-- Facebook -->
+          <a
+            href="https://www.facebook.com/profile.php?id=100064861143564&locale=ar_AR"
+            target="_blank"
+            class="facebook"
+          >
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+
+          <!-- Twitter -->
+          <a
+            href="https://twitter.com/YourAccount"
+            target="_blank"
+            class="twitter"
+          >
+            <i class="fa-brands fa-twitter"></i>
+          </a>
+
+          <!-- Instagram -->
+          <a
+            href="https://instagram.com/YourAccount"
+            target="_blank"
+            class="instagram"
+          >
+            <i class="fa-brands fa-instagram fa-fw"></i>
+          </a>
+
+          <!-- Google -->
+          <a href="#" class="google">
+            <i class="fa-brands fa-google-plus-g"></i>
+          </a>
+        </div>
+      </nav>
+    </nav>
+  </body>
+</html>
