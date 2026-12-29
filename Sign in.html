@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign in page</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="all-signin">
+    <div class="all-signin">
+      <div class="login-container">
+        <form id="loginForm" class="form-box">
+          <h2 class="h2">Welcom To El_Shamy Restorant</h2>
+          <div class="input-group">
+            <input type="text" placeholder="user name or email" required />
+          </div>
+          <div class="input-group">
+            <input type="password" placeholder="password" required />
+          </div>
+          <button type="submit" class="btn">Submit</button>
+          <p class="footer-text">
+            ليس لديك حساب؟ <a href="Sign up.html">سجل الآن</a>
+          </p>
+        </form>
+
+        <div id="logoutSection" class="form-box hidden">
+          <h2 class="h2">Login Sucssed!</h2>
+          <a href="Home.html">
+          <button class="btn logout-btn" onclick="toggleView()">
+          Contanue To Home
+          </button>
+          </a>
+        </div>
+      </div>
+      <img src="img/logo 3.png" href="Home.html" class="signin-img" />
+    </div>
+    <script src="script.js"></script>
+    <style>
+  body{
+    margin:0;
+    padding: 0;
+  }
+</style>
+  </body>
+</html>
